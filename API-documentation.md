@@ -15,42 +15,52 @@ This page ~~and an OpenAPI spec~~ are maintained to fully document it.
     - `url`
         - required
         - string
+        - *http request destination*
     - `method`
         - optional
             - defaults to `get`
         - string
-        - must be one of the following (case-insensitive)
+        - *http request method*
+        - valid options are the following (case-insensitive)
             - `get`
             - `post` *unsupported right now*
             - `put` *unsupported right now*
             - `delete` *unsupported right now*
+    - `script`
+        - optional
+            - defaults to none/null
+        - string
+        - *script you'd like run on the page before writing state to output*
     - `invoke_events`
         - optional
             - defaults to `[]` (none)
         - list of strings
+        - *page events you'd like the render service to invoke before writing state to output*
         - valid options are the following (case-insensitive)
             - `click` *unsupported right now*
             - `mouseover` *unsupported right now*
 - Output (JSON object)
     - `body`
         - string
+        - *response body*
     - `status_code`
         - number/integer
+        - *http response status code*
     - `errors`
         - list of strings
-        - error messages written to JS console
+        - *error messages written to JS console*
     - `messages`
         - list of strings
-        - info messages written to JS console
+        - *info/non-error messages written to JS console*
     - `alerts`
         - list of strings
-        - alert popups
+        - *alert popups*
     - `confirms`
         - list of strings
-        - confirm popups
+        - *confirm popups*
     - `prompts`
         - list of strings
-        - prompt popups
+        - *prompt popups*
        
 ## POST /configure
 
