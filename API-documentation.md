@@ -1,6 +1,6 @@
 headbro is commanded entirely by a REST API.
 
-This page ~~and an OpenAPI spec~~ are maintained to fully document it.
+This page and an [**OpenAPI spec**](https://github.com/gingeleski/headbro/blob/master/swagger.json) are maintained to fully document it.
 
 ## Meta
 
