@@ -61,6 +61,20 @@ This page and an [**OpenAPI spec**](https://github.com/gingeleski/headbro/blob/m
     - `prompts`
         - list of strings
         - *prompt popups*
+
+## POST /render/string
+
+- Input (JSON object)
+    - `request_string`
+        - this or `response_string` is required
+        - string
+        - "Burp Suite style" request string
+    - `response_string`
+        - this or `request_string` is required
+        - string
+        - "Burp Suite style" response string
+- Output (JSON object)
+    - **This is the same as the** `POST /render` **output(s)**
        
 ## POST /configure
 
